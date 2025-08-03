@@ -1,0 +1,10 @@
+{
+  "name": "Taller2DeEjercciosJS",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Taller2DeEjerciciosJS.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true
+}
